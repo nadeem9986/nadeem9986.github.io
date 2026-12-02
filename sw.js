@@ -1,6 +1,6 @@
 /* Mirror service worker: fresh HTML online, cached assets and offline fallback.
    Bump CACHE_VERSION on every deploy so old caches are invalidated cleanly. */
-var CACHE_VERSION = 'n4deem-mirror-snake-2026-11-02-v3';
+var CACHE_VERSION = 'n4deem-mirror-snake-2026-12-02-v4';
 var ASSETS = [
   '/',
   '/index.html',
