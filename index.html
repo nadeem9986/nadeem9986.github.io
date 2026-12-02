@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>NADEEM | Software Engineer</title>
-<meta name="description" content="Nadeem is a software engineer in Bengaluru who builds production web interfaces, Android apps and AI-assisted workflows. Software engineering at SmiRox Ventures; ships with HTML, CSS, JavaScript, React, Node.js and Kotlin." />
+<title>NADEEM | Software Engineer, Full-stack & AI Applications</title>
+<meta name="description" content="Nadeem is a software engineer in Bengaluru building full-stack and AI applications: Node.js backends, Python AI services, RAG, agents and guardrails, deployed on AWS." />
 <meta name="theme-color" content="#0a0a0a" />
 <meta property="og:title" content="NADEEM | Software Engineer" />
-<meta property="og:description" content="Software engineer building production web interfaces and AI-assisted systems. FamEase UIs across 8+ domains at SmiRox Ventures." />
+<meta property="og:description" content="Nadeem is a software engineer in Bengaluru building full-stack and AI applications: Node.js backends, Python AI services, RAG, agents and guardrails, deployed on AWS." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://n4deem.site" />
 <link rel="preload" href="assets/webfonts/DepartureMono-Regular.woff2" as="font" type="font/woff2" crossorigin />
@@ -280,7 +280,7 @@ h2 .slash { color: var(--faint); }
 .hero-copy h1 span { color: var(--dim); }
 .hero-role { display: grid; margin-top: 1rem; font-size: clamp(0.95rem, 2.6vw, 1.25rem); color: var(--ink); letter-spacing: 0.1em; }
 /* Keep the full headline footprint while letters type and erase. */
-.hero-role::after { content: "SOFTWARE ENGINEER - I build production web interfaces._"; visibility: hidden; pointer-events: none; grid-area: 1 / 1; }
+.hero-role::after { content: "SOFTWARE ENGINEER | FULL-STACK & AI APPLICATIONS_"; visibility: hidden; pointer-events: none; grid-area: 1 / 1; }
 .hero-role-live { grid-area: 1 / 1; }
 .hero-role .cursor { display: inline-block; width: 0.6em; color: var(--white); animation: blink 1s steps(2) infinite; }
 .hero-sub { margin-top: 1.2rem; color: var(--dim); max-width: 46ch; font-size: 0.92rem; }
@@ -495,6 +495,7 @@ footer a { color: var(--dim); }
   <a class="nav-brand" href="#top"><img class="brand-logo" src="assets/logo.svg" alt="" width="22" height="22" />Nadeem</a>
   <nav class="nav-links" aria-label="Primary">
     <span class="nav-status">SYS.ONLINE</span>
+    <a href="#about">About</a>
     <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#skills">Skills</a>
@@ -507,131 +508,115 @@ footer a { color: var(--dim); }
 
 <main id="top">
 
-  <section class="hero">
+    <section class="hero">
     <div class="hero-copy">
       <p class="kicker">// Portfolio Interface v2.1</p>
       <h1>NADEEM</h1>
-      <p class="hero-role"><span class="hero-role-live">SOFTWARE ENGINEER - I build <span id="typed"></span><span class="cursor">_</span></span></p>
-      <p class="hero-sub">Software engineer in Bengaluru who uses AI to ship faster. I design and build production web interfaces, Android apps and the plumbing that deploys them.</p>
+      <p class="hero-role"><span class="hero-role-live">SOFTWARE ENGINEER | <span id="typed"></span><span class="cursor">_</span></span></p>
+      <p class="hero-sub">Bengaluru. B.E. in Information Science. About 9 months building full-stack product interfaces, backend fixes and AI features at SmiRox.</p>
       <div class="hero-ctas">
-        <a class="btn solid" href="#projects">View Projects</a>
-        <a class="btn" href="#terminal">Open Terminal</a>
-        <a class="btn" href="https://github.com/nadeem9986" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn solid" href="#projects">View work</a>
+        <a class="btn" href="resume/Nadeem_resume.pdf" target="_blank" rel="noopener">Download resume</a>
+        <a class="btn" href="#contact">Contact</a>
       </div>
-      <div class="hero-stats">
-        <div class="stat"><div class="num">8+</div><div class="lbl">Product UIs shipped</div></div>
-        <div class="stat"><div class="num" id="statRepos">24</div><div class="lbl">Public repos</div></div>
-        <div class="stat"><div class="num">1</div><div class="lbl">Live client site</div></div>
-      </div>
+      <p class="hero-meta" style="margin-top:1.4rem;color:var(--faint);font-size:0.78rem;letter-spacing:0.18em;text-transform:uppercase">Bengaluru, India | SmiRox Ventures LLP</p>
     </div>
     <div class="panel status-panel reveal in">
       <div class="sp-head"><span class="ledsq"></span> SYSTEM STATUS</div>
       <div class="sp-row"><span class="k">Role</span><span class="v">Software Engineer</span></div>
       <div class="sp-row"><span class="k">Base</span><span class="v">Bengaluru, India</span></div>
       <div class="sp-row"><span class="k">Work</span><span class="v">SmiRox Ventures LLP</span></div>
-      <div class="sp-row"><span class="k">Focus</span><span class="v">Web UIs - Android - AI-assisted dev</span></div>
-      <div class="sp-row"><span class="k">Status</span><span class="v on">Open to SDE roles</span></div>
+      <div class="sp-row"><span class="k">Focus</span><span class="v">Full-stack &amp; AI applications</span></div>
+      <div class="sp-row"><span class="k">Tools</span><span class="v">Python - Node.js - AWS - React</span></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <span class="sec-tag reveal">Summary</span>
+    <h2 class="reveal">Professional <span class="slash">/</span> Summary</h2>
+    <div class="panel reveal"><p>AI Developer with a B.E. in Information Science and about 9 months of hands-on experience building full-stack product interfaces, backend fixes and AI features at SmiRox. Builds LLM applications with RAG, multi-agent workflows and guardrails using Python and LangChain/LangGraph, and delivers work on AWS. Comfortable with React, Node.js microservices, MongoDB, Git and CI/CD.</p></div>
+  </section>
+
+  <section id="highlights">
+    <span class="sec-tag reveal">Profile Highlights</span>
+    <h2 class="reveal">Profile <span class="slash">/</span> Highlights</h2>
+    <div class="xp-item reveal"><ul><li>Built RAG, multi-agent and browser-agent projects in Python with LangChain, LangGraph and hosted LLM APIs.</li><li>Added rule-based guardrails to an AI assistant and built an MCP server connecting FamEase to ChatGPT and Claude.</li><li>Redesigned FamEase interfaces across about eight domains and subdomains; UI and backend work deployed to AWS.</li><li>Delivered a complete live website for a freelance client, from UI and branding to launch.</li></ul></div>
+  </section>
+
+  <section id="education">
+    <span class="sec-tag reveal">Education</span>
+    <h2 class="reveal">Education</h2>
+    <div class="xp-item reveal">
+      <div class="xp-role">Bachelor of Engineering (B.E) in Information Science</div>
+      <div class="xp-org">The Oxford College of Engineering, Bengaluru</div>
+      <div class="xp-dates">2025 | Karnataka</div>
+    </div>
+    <div class="xp-item reveal">
+      <div class="xp-role">Full Stack Web Development Certification</div>
+      <div class="xp-org">Ethnotech Academy, Bengaluru</div>
+      <div class="xp-dates">2025</div>
     </div>
   </section>
 
   <section id="experience">
-    <span class="sec-tag reveal">01 // Experience</span>
-    <h2 class="reveal">Work <span class="slash">/</span> Log</h2>
-
+    <span class="sec-tag reveal">Experience</span>
+    <h2 class="reveal">Work <span class="slash">/</span> Experience</h2>
     <div class="xp-item reveal">
-      <div class="xp-role">Software engineering - full-time</div>
+      <div class="xp-role">Software Engineer (Intern, Mar 2026 - Apr 2026)</div>
       <div class="xp-org">SmiRox Ventures LLP</div>
-      <div class="xp-dates">Apr 2026 - Present</div>
-      <ul>
-        <li>Redesign and build <b>FamEase product UIs across ~8 domains and subdomains</b> with plain HTML, CSS and JavaScript.</li>
-        <li>Built the <b>smirox.com</b> company website UI.</li>
-        <li>Ship interface changes through the company's <b>CI/CD pipeline</b>.</li>
-      </ul>
+      <div class="xp-dates">Apr 2026 - Present | Bengaluru</div>
+      <ul><li>Fixed backend issues in Node.js, including a document-type mismatch that broke document creation and a broken PDF preview.</li><li>Redesigned FamEase product interfaces across approximately eight domains and subdomains using HTML, CSS and JavaScript; pages are used by the internal developer team.</li><li>Added rule-based guardrails to the AI assistant (Python service) so it stays on topic for FamEase.</li><li>Unified inconsistent layouts into a cohesive company theme and shipped UI changes to the company's React application.</li><li>Created an MCP server in Python for FamEase and connected it to ChatGPT and Claude as a plugin to create certificate requests and track their progress.</li><li>Deployed these changes (UI, backend fixes, guardrails and MCP server) to AWS.</li><li>Designed the UI and visual identity for smirox.com and deployed updates through the existing CI/CD pipeline.</li><li>Did SEO for FamEase so it is recognisable in search.</li></ul>
     </div>
-
     <div class="xp-item reveal">
-      <div class="xp-role">Intern</div>
-      <div class="xp-org">SmiRox Ventures LLP</div>
-      <div class="xp-dates">Mar 2026 - Apr 2026</div>
-      <ul>
-        <li>Started on the FamEase UI rebuild; converted to full-time after the first month.</li>
-      </ul>
-    </div>
-
-    <div class="xp-item reveal">
-      <div class="xp-role">Freelance web developer</div>
-      <div class="xp-org">Only Apple Tech</div>
-      <div class="xp-dates">Dec 2025 - Jan 2026</div>
-      <ul>
-        <li>Designed and built the company website, live at <a href="https://onlyappletech.in" target="_blank" rel="noopener">onlyappletech.in</a>.</li>
-      </ul>
+      <div class="xp-role">Web Developer</div>
+      <div class="xp-org">Only Apple Tech (Freelance)</div>
+      <div class="xp-dates">Dec 2025 - Jan 2026 | Bengaluru</div>
+      <ul><li>Designed, built and delivered the complete live website (onlyappletech.in) for an independent Apple-device repair business.</li><li>Created the UI, visual branding and vector assets using AI-assisted design tools.</li><li>Did SEO for the site so the business is recognisable in search.</li></ul>
     </div>
   </section>
 
   <section id="projects">
-    <span class="sec-tag reveal">02 // Projects</span>
-    <h2 class="reveal">Selected <span class="slash">/</span> Builds</h2>
+    <span class="sec-tag reveal">Projects</span>
+    <h2 class="reveal">Projects</h2>
     <div class="cards">
       <div class="panel card reveal">
-        <div class="ph"><h3><span class="glyph">&#9670;</span> Dreamlock</h3><span class="tag badge-dev">In development</span></div>
-        <p>Android digital-wellbeing app that locks distracting apps so goals come first. 100% offline, zero data collection.</p>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Android</span></div>
-        <a class="card-link" href="https://github.com/nadeem9986/Dreamlock" target="_blank" rel="noopener">Repository</a>
+        <div class="ph"><h3><span class="glyph">&#9670;</span> rag-eval-rerank</h3></div>
+        <p>RAG system that compares keyword, dense, hybrid and reranked retrieval, then answers with numbered citations.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">fastembed</span><span class="tag">Groq</span></div>
+        <a class="card-link" href="https://github.com/nadeem9986/rag-eval-rerank" target="_blank" rel="noopener">github.com/nadeem9986/rag-eval-rerank</a>
       </div>
       <div class="panel card reveal">
-        <div class="ph"><h3><span class="glyph">&#9670;</span> Only Apple Tech</h3><span class="tag badge-live">Live</span></div>
-        <p>Company website for an Apple-device repair and sales shop. Designed, built and shipped as a freelance engagement.</p>
-        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
-        <a class="card-link" href="https://onlyappletech.in" target="_blank" rel="noopener">Visit site</a>
+        <div class="ph"><h3><span class="glyph">&#9670;</span> langgraph-research-crew</h3></div>
+        <p>Multi-agent workflow: a planner splits a goal, parallel workers research it, and a judge requests revisions.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">LangGraph</span></div>
+        <a class="card-link" href="https://github.com/nadeem9986/langgraph-research-crew" target="_blank" rel="noopener">github.com/nadeem9986/langgraph-research-crew</a>
       </div>
       <div class="panel card reveal">
-        <div class="ph"><h3><span class="glyph">&#9670;</span> Legal AI RAG Assistant</h3></div>
-        <p>RAG chatbot over real legal documents with sourced answers. LangChain orchestration, OpenAI embeddings, Pinecone vector store.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">LangChain</span><span class="tag">Pinecone</span></div>
-        <a class="card-link" href="https://github.com/nadeem9986/legal-ai-rag-assistant" target="_blank" rel="noopener">Repository</a>
+        <div class="ph"><h3><span class="glyph">&#9670;</span> browser-agent</h3></div>
+        <p>Browser agent that does tasks on websites with an LLM, limited to allowed domains and blocked from risky clicks.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">LLM</span></div>
+        <a class="card-link" href="https://github.com/nadeem9986/browser-agent" target="_blank" rel="noopener">github.com/nadeem9986/browser-agent</a>
       </div>
       <div class="panel card reveal">
-        <div class="ph"><h3><span class="glyph">&#9670;</span> InsightFlow</h3></div>
-        <p>Upload a CSV, query it in plain English. Conversational data analysis with a liquid-glass UI.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">LangChain</span><span class="tag">GPT-4o-mini</span></div>
-        <a class="card-link" href="https://github.com/nadeem9986/InsightFlow-CSV-Analyzer" target="_blank" rel="noopener">Repository</a>
+        <div class="ph"><h3><span class="glyph">&#9670;</span> legal-rag-guardrails-demo</h3></div>
+        <p>Adds input and output guardrails to a legal RAG chatbot, with a before/after comparison on free local models.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">local models</span></div>
+        <a class="card-link" href="https://github.com/nadeem9986/legal-rag-guardrails-demo" target="_blank" rel="noopener">github.com/nadeem9986/legal-rag-guardrails-demo</a>
       </div>
     </div>
   </section>
 
   <section id="skills">
-    <span class="sec-tag reveal">03 // Skills</span>
-    <h2 class="reveal">Tech <span class="slash">/</span> Arsenal</h2>
+    <span class="sec-tag reveal">Technical Skills</span>
+    <h2 class="reveal">Technical <span class="slash">/</span> Skills</h2>
     <div class="skill-grid">
-      <div class="panel skill-group reveal">
-        <h3>Frontend</h3>
-        <div class="tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Tailwind</span><span class="tag">Figma</span></div>
-      </div>
-      <div class="panel skill-group reveal">
-        <h3>Backend &amp; Data</h3>
-        <div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">REST APIs</span><span class="tag">MongoDB</span><span class="tag">MySQL</span></div>
-      </div>
-      <div class="panel skill-group reveal">
-        <h3>Platform &amp; Tools</h3>
-        <div class="tags"><span class="tag">Git / GitHub</span><span class="tag">CI/CD</span><span class="tag">Docker</span><span class="tag">Linux</span><span class="tag">LLM API integration</span></div>
-      </div>
-      <div class="panel skill-group reveal">
-        <h3>Mobile</h3>
-        <div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Room</span></div>
-      </div>
-      <div class="panel skill-group reveal hobby">
-        <h3>Hobby Lab - Robotics</h3>
-        <p>Weekend bench: ESP32 firmware, a 4-DOF robot arm with analytic IK, and browser-controlled OLED robot eyes.</p>
-        <div class="tags">
-          <a class="tag" href="https://github.com/nadeem9986/c-robot-arm" target="_blank" rel="noopener">c-robot-arm</a>
-          <a class="tag" href="https://github.com/nadeem9986/RoboEyes-ESP32-Full-Web-Dashboard" target="_blank" rel="noopener">RoboEyes</a>
-          <a class="tag" href="https://github.com/nadeem9986/esp32-cam-module-working-code" target="_blank" rel="noopener">ESP32-CAM</a>
-        </div>
-      </div>
-      <div class="panel skill-group reveal">
-        <h3>Currently Leveling Up</h3>
-        <div class="tags"><span class="tag">Android internals</span><span class="tag">Agentic AI systems</span><span class="tag">System design</span></div>
-      </div>
+      <div class="panel skill-group reveal"><h3>Languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span></div></div>
+      <div class="panel skill-group reveal"><h3>Backend</h3><div class="tags"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">REST APIs</span><span class="tag">JWT/OAuth</span><span class="tag">Microservices</span><span class="tag">MongoDB</span><span class="tag">MySQL</span></div></div>
+      <div class="panel skill-group reveal"><h3>Frontend</h3><div class="tags"><span class="tag">React.js</span><span class="tag">Tailwind CSS</span><span class="tag">Figma</span></div></div>
+      <div class="panel skill-group reveal"><h3>Engineering</h3><div class="tags"><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Linux</span><span class="tag">CI/CD</span></div></div>
+      <div class="panel skill-group reveal"><h3>GenAI</h3><div class="tags"><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">RAG</span><span class="tag">Pinecone</span><span class="tag">OpenAI and Gemini APIs</span><span class="tag">Multimodal models</span><span class="tag">Local AI models</span><span class="tag">MCP</span></div></div>
+      <div class="panel skill-group reveal"><h3>Mobile</h3><div class="tags"><span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Room</span></div></div>
+      <div class="panel skill-group reveal"><h3>Core Competencies</h3><div class="tags"><span class="tag">Generative AI Applications &amp; Agents</span><span class="tag">RAG &amp; Vector Search</span><span class="tag">Guardrails &amp; Responsible AI</span><span class="tag">MCP Integrations</span><span class="tag">REST APIs &amp; Microservices</span><span class="tag">Full-Stack Web Development</span></div></div>
     </div>
   </section>
 
@@ -766,7 +751,7 @@ footer a { color: var(--dim); }
 
   /* typed headline */
   var typed = document.getElementById("typed");
-  var phrases = ["production web interfaces.", "fast, clean UIs.", "AI-assisted workflows.", "Android apps."];
+  var phrases = ["FULL-STACK & AI APPLICATIONS"];
   var pi = 0, ci = 0, deleting = false;
   function tick() {
     if (!typed) return;
@@ -825,10 +810,10 @@ footer a { color: var(--dim); }
   function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
   var CMDS = {
     help: "Available commands:\n  about        who is Nadeem\n  experience   work history\n  projects     selected builds\n  skills       tech arsenal\n  contact      open a channel\n  resume       download the resume\n  github       open GitHub profile\n  linkedin     open LinkedIn\n  jarvis       ...\n  snake        play Snake (experiment)\n  clear        wipe the screen",
-    about: "Nadeem - software engineer based in Bengaluru, India.\nBuilds production web interfaces, Android apps and AI-assisted workflows.\nSoftware engineering at SmiRox Ventures LLP. Robotics on weekends, as a hobby.",
-    experience: "SmiRox Ventures LLP\n  Software engineering (full-time)   Apr 2026 - Present\n  Intern                             Mar 2026 - Apr 2026\n  > FamEase product UIs across ~8 domains/subdomains (HTML/CSS/JS)\n  > smirox.com company site UI | ships via company CI/CD\n\nOnly Apple Tech - freelance\n  Dec 2025 - Jan 2026\n  > Company website, live at https://onlyappletech.in",
-    projects: "Dreamlock ............ Android wellbeing app | Kotlin + Jetpack Compose (in dev)\nOnly Apple Tech ...... live client site | https://onlyappletech.in\nLegal AI RAG ......... legal-doc chatbot | LangChain + Pinecone\nInsightFlow .......... chat with CSVs | LangChain + GPT-4o-mini\n\ntype 'github' for the full repo list",
-    skills: "Frontend .. React | JavaScript | HTML5 | CSS3 | Tailwind | Figma\nBackend ... Node.js | Express | REST APIs\nData ...... MongoDB | MySQL\nPlatform .. Git/GitHub | CI/CD | Docker | Linux | LLM API integration\nMobile .... Kotlin | Jetpack Compose | Room",
+    about: "Nadeem - software engineer based in Bengaluru, India.\nAI Developer with a B.E. in Information Science and about 9 months of hands-on experience building full-stack product interfaces, backend fixes and AI features at SmiRox. Builds LLM applications with RAG, multi-agent workflows and guardrails using Python and LangChain/LangGraph, and delivers work on AWS. Comfortable with React, Node.js microservices, MongoDB, Git and CI/CD.",
+    experience: "SmiRox Ventures LLP - Software Engineer (Intern Mar 2026 - Apr 2026)   Apr 2026 - Present\n  > Fixed backend issues in Node.js, including a document-type mismatch that broke document creation and a broken PDF preview.\n  > Redesigned FamEase product interfaces across approximately eight domains and subdomains using HTML, CSS and JavaScript; pages are used by the internal developer team.\n  > Added rule-based guardrails to the AI assistant (Python service) so it stays on topic for FamEase.\n  > Unified inconsistent layouts into a cohesive company theme and shipped UI changes to the company's React application.\n  > Created an MCP server in Python for FamEase and connected it to ChatGPT and Claude as a plugin to create certificate requests and track their progress.\n  > Deployed these changes (UI, backend fixes, guardrails and MCP server) to AWS.\n  > Designed the UI and visual identity for smirox.com and deployed updates through the existing CI/CD pipeline.\n  > Did SEO for FamEase so it is recognisable in search.\n\nOnly Apple Tech (Freelance) - Web Developer   Dec 2025 - Jan 2026\n  > Designed, built and delivered the complete live website (onlyappletech.in) for an independent Apple-device repair business.\n  > Created the UI, visual branding and vector assets using AI-assisted design tools.\n  > Did SEO for the site so the business is recognisable in search.",
+    projects: "rag-eval-rerank | Python, fastembed, Groq | https://github.com/nadeem9986/rag-eval-rerank\n  RAG system that compares keyword, dense, hybrid and reranked retrieval, then answers with numbered citations.\nlanggraph-research-crew | Python, LangGraph | https://github.com/nadeem9986/langgraph-research-crew\n  Multi-agent workflow: a planner splits a goal, parallel workers research it, and a judge requests revisions.\nbrowser-agent | Python, LLM | https://github.com/nadeem9986/browser-agent\n  Browser agent that does tasks on websites with an LLM, limited to allowed domains and blocked from risky clicks.\nlegal-rag-guardrails-demo | Python, local models | https://github.com/nadeem9986/legal-rag-guardrails-demo\n  Adds input and output guardrails to a legal RAG chatbot, with a before/after comparison on free local models.",
+    skills: "Languages: Python, JavaScript, HTML5, CSS3\nBackend: Node.js, Express.js, REST APIs, JWT/OAuth, Microservices, MongoDB, MySQL\nFrontend: React.js, Tailwind CSS, Figma\nEngineering: AWS, Docker, Git, GitHub, Linux, CI/CD\nGenAI: LangChain, LangGraph, RAG, Pinecone, OpenAI and Gemini APIs, Multimodal models, Local AI models, MCP\nMobile: Kotlin, Jetpack Compose, Room\nCore Competencies: Generative AI Applications & Agents; RAG & Vector Search; Guardrails & Responsible AI; MCP Integrations; REST APIs & Microservices; Full-Stack Web Development",
     contact: "email .... nadeemise2025@gmail.com\ngithub ... https://github.com/nadeem9986\nlinkedin . https://www.linkedin.com/in/nadeem-233a46256\nbase ..... Bengaluru, India\nstatus ... OPEN TO SOFTWARE ENGINEER ROLES",
     jarvis: "At your service, sir.\n(All systems nominal. Arc reactor output steady. Resume is one command away: 'resume')",
     sudo: "Nice try. This incident will be reported to the boss.",
